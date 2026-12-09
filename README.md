@@ -13,6 +13,10 @@ Most of my work lives in private company repos, so the numbers below come from s
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-oss-dark.svg">
+    <img alt="Open source: 3 merged upstream pull requests to OpenClaw and Recursive Language Models." src="assets/card-oss-light.svg" width="49%">
+  </picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-agents-dark.svg">
     <img alt="Production AI agents: mortgage underwriting automation. 95%+ field-level extraction accuracy, LLM cost per run cut from $25 to $5, workflow debugging time cut from 3 to 5 hours down to 1 hour." src="assets/card-agents-light.svg" width="49%">
   </picture>
@@ -23,10 +27,6 @@ Most of my work lives in private company repos, so the numbers below come from s
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/card-ds-dark.svg">
     <img alt="Optimization and forecasting: applied data science 2022 to 2024. Upload capacity scaled from 5 GB to 5 TB, pop-up store forecast accuracy up 22%, hundreds of workers scheduled with linear programming." src="assets/card-ds-light.svg" width="49%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/card-oss-dark.svg">
-    <img alt="Open source: 3 merged upstream pull requests to OpenClaw and Recursive Language Models." src="assets/card-oss-light.svg" width="49%">
   </picture>
 </p>
 
