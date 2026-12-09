@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="200" viewBox="0 0 440 200" role="img" aria-label="3 merged upstream PRs">
+<g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="439" height="199" rx="14" fill="#0d1117" stroke="#30363d"/>
+<rect x="0.5" y="22" width="4" height="40" rx="2" fill="#a5b4fc"/>
+<text x="28" y="36" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#a5b4fc">OPEN SOURCE</text>
+<text x="28" y="62" font-size="18" font-weight="700" fill="#f0f6fc">3 merged upstream PRs</text>
+<line x1="28" y1="78" x2="412" y2="78" stroke="#30363d"/>
+<text x="28" y="112" font-size="21" font-weight="800" fill="#f0f6fc">OpenClaw</text><text x="178" y="112" font-size="13.5" fill="#9aa7b8">SSE transport for remote MCP</text><text x="28" y="142" font-size="21" font-weight="800" fill="#f0f6fc">OpenClaw</text><text x="178" y="142" font-size="13.5" fill="#9aa7b8">Discord auth failure fix</text><text x="28" y="172" font-size="21" font-weight="800" fill="#f0f6fc">RLM</text><text x="178" y="172" font-size="13.5" fill="#9aa7b8">parallel batched LLM subcalls</text>
+</g>
+</svg>
